@@ -25,6 +25,10 @@
 
 
 
+4. Weitere Befehle findest du mit dem Befehl `#help`
+
+
+
 
 
 
