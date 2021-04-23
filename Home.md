@@ -8,7 +8,7 @@
    Im Idealfall haben die Betroffenen Personen eine Rolle, die den selben Namen wie die Zenturie hat, damit die Benachrichtungen höchste  Aufmerksamkeit erlangen können.
    Im folgenden Beispiel ist die Zenturie die A20b.
 
-   ![Beispiel zum setzen eines Channels für Benachrichtungen](https://kreyoo.github.io/nak-vorlesungen-bot/images/roles.png)
+   ![Beispiel für Rollen](https://kreyoo.github.io/nak-vorlesungen-bot/images/roles.png)
 
 3. Einstellen des Benachrichtungen-Channels
 
