@@ -5,7 +5,7 @@
 
 2. Auf dem Discord-Server kann in dem gewünschten Channel die Benachrichtung eingestellt werden.
 
-    Dazu die Nachricht `_set <Name der Zenturie>` in den gewünschten Channel senden.
+    Dazu die Nachricht `#set <Name der Zenturie>` in den gewünschten Channel senden.
 
     ![Beispiel zum setzen eines Channels für Benachrichtungen](https://kreyoo.github.io/nak-vorlesungen-bot/images/command_set.png)
 
@@ -15,7 +15,7 @@
 
 3. Die Zugangsdaten für Zoom-Meetings beim Bot hinterlegen.
 
-    Dazu die Nachricht `_link <Modul-ID> <Link zum Meeting> <Kennwort zum Meeting>` in den gewünschten Channel senden.
+    Dazu die Nachricht `#link <Modul-ID> <Link zum Meeting> <Kennwort zum Meeting>` in den gewünschten Channel senden.
 
     ![Beispiel zum hinterlegen der Zoom-Daten](https://kreyoo.github.io/nak-vorlesungen-bot/images/command_link.png)
 
